@@ -2,7 +2,8 @@
   "overrides": {
     "xml2js": "0.5.0",
     "uuid": "11.1.1",
-    "xmldom": "npm:@xmldom/xmldom@^0.8.15"
+    "xmldom": "npm:@xmldom/xmldom@^0.8.15",
+    "glob@>=9": "^14.0.6"
   },
   "name": "LibreTranslateApp",
   "version": "1.0.0",
@@ -44,11 +45,11 @@
     "@react-native-community/cli-platform-ios": "20.2.0",
     "@testing-library/react-native": "^14.1.0",
     "@types/jest": "^30.0.0",
-    "@babel/preset-env": "^8.0.2",
-    "@babel/core": "^8.1.2",
+    "@babel/preset-env": "^7.29.0",
+    "@babel/core": "^7.29.0",
     "@types/react": "^19.3.0",
     "prettier": "^3.10.1",
-    "eslint": "^10.15.0",
+    "eslint": "^9.39.5",
     "@react-native/typescript-config": "0.88.0",
     "@react-native/eslint-config": "^0.88.1",
     "@testing-library/jest-native": "^5.4.3",
@@ -57,7 +58,7 @@
     "@react-native-community/cli": "20.2.0",
     "@react-native/metro-config": "^0.88.1",
     "@react-native/jest-preset": "0.85.2",
-    "@babel/runtime": "^8.1.0",
+    "@babel/runtime": "^7.29.0",
     "@types/react-test-renderer": "^19.3.0",
     "@react-native/babel-preset": "^0.88.0",
     "react-test-renderer": "19.3.0",
