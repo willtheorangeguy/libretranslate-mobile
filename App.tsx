@@ -28,7 +28,7 @@ function AppShell() {
 
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle={colors.statusBarStyle} backgroundColor={colors.background} />
+      <StatusBar barStyle={colors.statusBarStyle} />
       <PaperProvider
         theme={{
           ...(colors.isDark ? MD3DarkTheme : MD3LightTheme),

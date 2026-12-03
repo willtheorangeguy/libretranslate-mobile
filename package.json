@@ -3,7 +3,8 @@
     "xml2js": "0.5.0",
     "uuid": "11.1.1",
     "xmldom": "npm:@xmldom/xmldom@^0.8.15",
-    "glob@>=9": "^14.0.6"
+    "glob@>=9": "^14.0.6",
+    "minimatch@>=7": "^11.0.9"
   },
   "name": "LibreTranslateApp",
   "version": "1.0.0",
