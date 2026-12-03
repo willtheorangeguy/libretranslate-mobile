@@ -46,7 +46,7 @@
     "@react-native-community/cli-platform-ios": "20.2.0",
     "@testing-library/react-native": "^14.1.0",
     "@types/jest": "^30.0.0",
-    "@babel/preset-env": "^7.29.0",
+    "@babel/preset-env": "^8.1.4",
     "@babel/core": "^7.29.0",
     "@types/react": "^19.3.0",
     "prettier": "^3.10.1",
